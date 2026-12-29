@@ -1,0 +1,36 @@
+{
+  "generatedAt": "2026-12-29T05:31:01.467Z",
+  "pagesDiscovered": 93,
+  "pagesParsed": 91,
+  "failedPages": 0,
+  "duplicatePages": 2,
+  "faqsExtracted": 175,
+  "totalChunks": 1282,
+  "documentsWithoutValidSourceUrl": 0,
+  "productsIndexed": {
+    "Company": 741,
+    "EasyINVEST": 2,
+    "EasyOFFICE": 82,
+    "EasyVAT (Legacy)": 2,
+    "EasyGST": 186,
+    "EasyACC": 22,
+    "EasyAudit": 36,
+    "EasyTAX": 128,
+    "EasyTDS": 70,
+    "EasyCMA": 12
+  },
+  "categoriesIndexed": {
+    "general": 112,
+    "product": 99,
+    "company": 54,
+    "guide": 3,
+    "support": 7,
+    "blog": 828,
+    "downloads": 3,
+    "faq": 175
+  },
+  "sources": {
+    "electrocom.in": 17,
+    "easyofficesoftware.com": 76
+  }
+}

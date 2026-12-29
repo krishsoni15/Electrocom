@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-navy: #091B36;
+  --color-navy-light: #12294D;
+  --color-brand-blue: #2563EB;
+  --color-brand-amber: #D97706;
+  --color-brand-amber-soft: #F59E0B;
+  --color-brand-cyan: #0891B2;
+  --color-ivory: #F8F7F4;
+  --color-sand: #EFECE6;
+  --color-surface: #FFFFFF;
+  --color-ink: #0F172A;
+  --color-ink-muted: #475467;
+  --color-success: #16A34A;
+  --font-sans: var(--font-plus-jakarta-sans), "Inter", system-ui, sans-serif;
+  --font-serif: var(--font-cormorant), Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  overscroll-behavior-y: none;
+}
+
+body {
+  background: #F8F7F4;
+  color: #0F172A;
+  font-family: var(--font-plus-jakarta-sans), "Inter", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.font-editorial {
+  font-family: var(--font-cormorant), Georgia, serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a,
+button,
+[role="button"],
+select,
+summary,
+label:has(input[type="checkbox"]),
+input[type="submit"],
+input[type="button"],
+input[type="checkbox"] {
+  cursor: pointer;
+}
+
+button:disabled,
+input:disabled {
+  cursor: not-allowed;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.clients-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 42s linear infinite;
+  will-change: transform;
+}
+
+.clients-marquee-wrap:hover .clients-marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .clients-marquee-track {
+    animation: none;
+  }
+}
+
+/* Subtle architectural editorial backgrounds (low contrast, high polish) */
+.bg-grid-editorial {
+  background-color: #f8fafc;
+  background-image:
+    linear-gradient(to right, rgba(9, 27, 54, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(9, 27, 54, 0.035) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.bg-dots-editorial {
+  background-color: #ffffff;
+  background-image: radial-gradient(rgba(9, 27, 54, 0.06) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+.bg-navy-editorial {
+  background-color: #091b36;
+  background-image:
+    radial-gradient(ellipse 70% 50% at 15% 0%, rgba(37, 99, 235, 0.2), transparent 60%),
+    radial-gradient(ellipse 50% 40% at 85% 15%, rgba(245, 184, 65, 0.12), transparent 60%),
+    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 56px 56px, 56px 56px;
+}

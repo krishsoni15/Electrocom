@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Electrocom EC Monogram">
+  <rect width="64" height="64" rx="14" fill="#091B36"/>
+  <path d="M16 18H38V24H22V29H35V35H22V40H38V46H16V18Z" fill="#FFFFFF"/>
+  <path d="M40 18H48C48 18 48 24 48 24H40V18Z" fill="#0891B2"/>
+  <path d="M40 40H48V46H40V40Z" fill="#2563EB"/>
+  <rect x="42" y="29" width="6" height="6" rx="1.5" fill="#38BDF8"/>
+</svg>
+

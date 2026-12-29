@@ -1,0 +1,59 @@
+.film {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background: #081729;
+}
+.film video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: 62% 16%;
+}
+.shade {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to bottom, rgba(4,17,34,.36), rgba(4,17,34,0) 22%, transparent 56%, rgba(4,17,34,.42) 100%),
+    linear-gradient(to right, rgba(3,16,32,.34), rgba(3,16,32,.14) 36%, transparent 65%);
+}
+@media (max-aspect-ratio: 1/1) {
+  .film video { object-position: 50% 30%; }
+  .shade {
+    background: linear-gradient(to bottom, rgba(4,17,34,.38), transparent 24%, rgba(4,17,34,0) 44%, rgba(4,17,34,.52) 100%);
+  }
+}
+@media (min-aspect-ratio: 5/2) {
+  .film video { object-position: 62% 9%; }
+}
+.toggle {
+  position: absolute;
+  z-index: 3;
+  right: clamp(16px, 2.5vw, 40px);
+  bottom: 88px;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(4,17,34,.44);
+  border: 1px solid #ffffff82;
+  color: white;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.toggle:hover { background: #071a32; }
+.toggle:focus-visible { outline: 3px solid #ffbb51; outline-offset: 4px; }
+/* Keep both people in frame on taller phones and blend into the copy area. */
+@media (max-aspect-ratio:9/16){
+  .film video{
+    object-fit:contain;
+    height:auto;
+    aspect-ratio:9/16;
+    -webkit-mask-image:linear-gradient(black 72%,transparent 100%);
+    mask-image:linear-gradient(black 72%,transparent 100%);
+  }
+}

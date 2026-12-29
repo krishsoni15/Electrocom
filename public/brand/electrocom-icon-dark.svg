@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Electrocom Icon Dark">
+  <path d="M12 14H38V21H19V28.5H34V35.5H19V43H38V50H12V14Z" fill="#FFFFFF"/>
+  <path d="M41 14H52V21H41V14Z" fill="#22D3EE"/>
+  <path d="M41 43H52V50H41V43Z" fill="#60A5FA"/>
+  <rect x="44" y="28.5" width="8" height="7" rx="1.5" fill="#38BDF8"/>
+</svg>
+
