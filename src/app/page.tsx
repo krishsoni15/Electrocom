@@ -99,7 +99,10 @@ export default function HomePage() {
       <HeroSection />
 
       {/* 2. Welcome to Electrocom + Demo Video (Left text / Right video) */}
-      <section id="overview-video" className="w-full scroll-mt-24 bg-white px-6 py-20 sm:px-10 lg:px-12 lg:py-24">
+      <section
+        id="overview-video"
+        className="w-full scroll-mt-24 bg-white bg-[radial-gradient(ellipse_55%_55%_at_82%_50%,rgba(37,99,235,0.065),transparent_70%),radial-gradient(ellipse_40%_45%_at_12%_20%,rgba(245,184,65,0.08),transparent_70%)] px-6 py-20 sm:px-10 lg:px-12 lg:py-24"
+      >
         <ScrollReveal className="mx-auto grid w-full max-w-[1600px] items-center gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-5">
             <div className="inline-flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.26em] text-[#475467]">

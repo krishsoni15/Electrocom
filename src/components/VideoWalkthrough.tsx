@@ -24,7 +24,7 @@ export function VideoWalkthrough() {
   }
 
   return (
-    <div className="group relative overflow-hidden border border-[#E2DFD7] bg-[#091B36] shadow-2xl shadow-slate-900/15">
+    <div className="group relative overflow-hidden rounded-2xl border border-slate-200/90 bg-[#091B36] shadow-[0_24px_60px_-15px_rgba(9,27,54,0.32)] ring-1 ring-slate-900/5">
       <video
         ref={videoRef}
         controls={started}
@@ -44,18 +44,26 @@ export function VideoWalkthrough() {
           type="button"
           onClick={startPlayback}
           aria-label="Play Electrocom product overview film"
-          className="absolute inset-0 flex flex-col items-center justify-center gap-4 bg-[#091B36]/45 text-white transition-colors hover:bg-[#091B36]/35"
+          className="absolute inset-0 flex items-center justify-center bg-gradient-to-t from-[#091B36]/65 via-transparent to-[#091B36]/10 text-white transition-colors duration-300 hover:from-[#091B36]/75"
         >
-          <span className="flex h-20 w-20 items-center justify-center rounded-full border border-white/60 bg-white/15 backdrop-blur-md transition-transform duration-300 group-hover:scale-105">
-            <Play className="ml-1 h-7 w-7 fill-white text-white" />
+          {/* Crisp floating play orb */}
+          <span className="flex h-20 w-20 items-center justify-center rounded-full border-2 border-[#F5B841]/90 bg-[#091B36]/80 shadow-[0_12px_36px_rgba(9,27,54,0.45)] backdrop-blur-md transition-transform duration-300 group-hover:scale-110 group-hover:bg-[#091B36]">
+            <Play className="ml-1 h-7 w-7 fill-[#F5B841] text-[#F5B841]" />
           </span>
-          <div className="text-center">
-            <div className="text-[11px] font-semibold uppercase tracking-[0.26em] text-[#FCD34D]">
-              Official Demo Film · Hindi
+
+          {/* Clean bottom-left caption bar (zero clash with poster artwork) */}
+          <div className="pointer-events-none absolute inset-x-0 bottom-0 flex items-end justify-between p-5 text-left">
+            <div>
+              <p className="text-[10px] font-bold uppercase tracking-[0.24em] text-[#F5B841]">
+                Official Demo Film · Hindi
+              </p>
+              <p className="mt-0.5 text-sm font-semibold text-white drop-shadow">
+                Electrocom Overview Presentation
+              </p>
             </div>
-            <div className="font-editorial mt-1 text-3xl font-medium tracking-tight text-white">
-              Electrocom Overview Presentation
-            </div>
+            <span className="hidden rounded-full border border-white/25 bg-white/10 px-3 py-1 text-[10px] font-semibold uppercase tracking-wider text-white backdrop-blur-sm sm:inline-block">
+              Click to Play
+            </span>
           </div>
         </button>
       )}
