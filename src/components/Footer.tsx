@@ -129,8 +129,9 @@ export function Footer() {
           <iframe
             title="Electrocom Software Ahmedabad Location Map"
             src="https://maps.google.com/maps?q=Sukhsagar%20Complex%20Usmanpura%20Cross%20Road%20Ashram%20Road%20Ahmedabad%20380013&t=&z=15&ie=UTF8&iwloc=&output=embed"
-            loading="lazy"
-            className="h-64 w-full border-0 sm:h-72"
+            width="100%"
+            height="280"
+            className="block h-64 w-full min-w-full border-0 sm:h-72"
             referrerPolicy="no-referrer-when-downgrade"
           />
         </div>

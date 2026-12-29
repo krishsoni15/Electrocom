@@ -33,37 +33,39 @@ export function Header() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-40 w-full text-white transition-all duration-300 ${
-        transparent
+      className={`fixed inset-x-0 top-0 z-40 w-full text-white transition-all duration-300 ${transparent
           ? 'bg-gradient-to-b from-[#061830]/60 via-[#061830]/20 to-transparent'
           : 'border-b border-white/10 bg-[#081A36]/95 shadow-sm backdrop-blur-md'
-      }`}
+        }`}
     >
       {/* Top Sleek Transparent Utility Strip — full horizontal span */}
       <div className={`text-[12.5px] transition-colors ${transparent ? 'bg-transparent' : 'bg-[#051226]'}`}>
-        <div className="flex h-10 w-full items-center justify-between gap-4 overflow-x-auto px-6 whitespace-nowrap lg:px-10">
-          <div className="flex items-center gap-6">
-            <Link href="/resources" className="inline-flex items-center gap-1.5 font-medium text-white/95 transition-colors hover:text-[#F5B841]">
-              <Download className="h-3.5 w-3.5 text-[#F5B841]" /> Download EasyGST
+        <div className="flex h-10 w-full items-center justify-between gap-3 overflow-hidden px-4 whitespace-nowrap sm:gap-4 sm:px-6 lg:px-10">
+          <div className="flex items-center gap-3 sm:gap-6">
+            <Link href="/resources" className="inline-flex items-center gap-1.5 whitespace-nowrap font-medium text-white/95 transition-colors hover:text-[#F5B841] sm:hidden">
+              <Download className="h-3.5 w-3.5 shrink-0 text-[#F5B841]" /> Downloads
             </Link>
-            <Link href="/resources" className="inline-flex items-center gap-1.5 font-medium text-white/95 transition-colors hover:text-[#F5B841]">
-              <Download className="h-3.5 w-3.5 text-[#F5B841]" /> Download EasyACC
+            <Link href="/resources" className="hidden items-center gap-1.5 whitespace-nowrap font-medium text-white/95 transition-colors hover:text-[#F5B841] sm:inline-flex">
+              <Download className="h-3.5 w-3.5 shrink-0 text-[#F5B841]" /> Download EasyGST
             </Link>
-            <Link href="/resources" className="hidden items-center gap-1.5 font-medium text-white/95 transition-colors hover:text-[#F5B841] sm:inline-flex">
-              <Download className="h-3.5 w-3.5 text-[#F5B841]" /> Download EasyOFFICE
+            <Link href="/resources" className="hidden items-center gap-1.5 whitespace-nowrap font-medium text-white/95 transition-colors hover:text-[#F5B841] md:inline-flex">
+              <Download className="h-3.5 w-3.5 shrink-0 text-[#F5B841]" /> Download EasyACC
+            </Link>
+            <Link href="/resources" className="hidden items-center gap-1.5 whitespace-nowrap font-medium text-white/95 transition-colors hover:text-[#F5B841] lg:inline-flex">
+              <Download className="h-3.5 w-3.5 shrink-0 text-[#F5B841]" /> Download EasyOFFICE
             </Link>
           </div>
-          <div className="flex items-center gap-5">
-            <span className="hidden items-center gap-1.5 font-medium text-white/95 md:inline-flex">
+          <div className="flex shrink-0 items-center gap-4 sm:gap-5">
+            <span className="hidden items-center gap-1.5 whitespace-nowrap font-medium text-white/95 md:inline-flex">
               <ShieldCheck className="h-4 w-4 fill-[#22C55E] text-[#061830]" /> ISO 9001:2015 Certified
             </span>
             <a
               href="https://www.easyofficesoftware.com/"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 font-semibold text-[#F5B841] hover:underline"
+              className="inline-flex items-center gap-1 whitespace-nowrap font-semibold text-[#F5B841] hover:underline"
             >
-              Visit easyofficesoftware.com <ArrowUpRight className="h-3.5 w-3.5" />
+              <span className="hidden sm:inline">Visit </span>easyofficesoftware.com <ArrowUpRight className="h-3.5 w-3.5 shrink-0" />
             </a>
           </div>
         </div>
@@ -129,9 +131,8 @@ export function Header() {
         <Link
           href="/"
           aria-label="Electrocom home"
-          className={`hidden shrink-0 items-center justify-center px-4 py-1.5 transition-all duration-300 lg:absolute lg:left-1/2 lg:flex lg:-translate-x-1/2 ${
-            transparent ? 'lg:-top-[22px]' : 'lg:top-1/2 lg:-translate-y-1/2'
-          }`}
+          className={`hidden shrink-0 items-center justify-center px-4 py-1.5 transition-all duration-300 lg:absolute lg:left-1/2 lg:flex lg:-translate-x-1/2 ${transparent ? 'lg:-top-[22px]' : 'lg:top-1/2 lg:-translate-y-1/2'
+            }`}
         >
           <BrandLogo variant="hero" />
         </Link>

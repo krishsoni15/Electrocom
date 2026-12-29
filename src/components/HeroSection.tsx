@@ -113,27 +113,27 @@ export function HeroSection() {
 
       {/* Edge-to-Edge Horizontal Balanced White Icon Bar */}
       <div className="shrink-0 border-b border-slate-200 bg-white shadow-xs">
-        <div className="flex w-full flex-wrap items-center justify-between gap-4 px-6 py-4 lg:flex-nowrap lg:px-10">
-          <div className="flex flex-1 flex-wrap items-center justify-between gap-y-2 divide-x divide-slate-200 lg:flex-nowrap lg:pr-6">
+        <div className="flex w-full flex-col gap-3 px-4 py-3.5 sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:gap-4 lg:px-10 lg:py-4">
+          <div className="grid flex-1 grid-cols-4 gap-1.5 sm:gap-2 lg:flex lg:flex-nowrap lg:items-center lg:justify-between lg:divide-x lg:divide-slate-200 lg:pr-6">
             {BOTTOM_SHORTCUTS.map((item) => {
               const Icon = item.icon;
               return (
                 <Link
                   key={item.label}
                   href={item.href}
-                  className="inline-flex flex-1 items-center justify-center gap-2.5 whitespace-nowrap px-3 py-2 text-[14px] font-semibold text-[#091B36] transition-colors first:justify-start first:pl-0 hover:text-[#2563EB] xl:px-4"
+                  className="inline-flex flex-col items-center justify-center gap-1 rounded-lg px-1 py-2 text-center text-[11px] font-semibold text-[#091B36] transition-colors hover:bg-slate-50 hover:text-[#2563EB] sm:text-xs lg:flex-1 lg:flex-row lg:gap-2.5 lg:whitespace-nowrap lg:rounded-none lg:px-3 lg:text-[14px] lg:first:justify-start lg:first:pl-0 lg:hover:bg-transparent xl:px-4"
                 >
-                  <Icon className="h-5 w-5 shrink-0 stroke-[1.7] text-[#091B36]" />
+                  <Icon className="h-4.5 w-4.5 shrink-0 stroke-[1.7] text-[#091B36] lg:h-5 lg:w-5" />
                   <span>{item.label}</span>
                 </Link>
               );
             })}
           </div>
 
-          <div className="flex shrink-0 items-center pr-0 lg:pr-16">
+          <div className="flex shrink-0 items-center lg:pr-16">
             <Link
               href="/resources"
-              className="inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-white px-5 py-2.5 text-[14px] font-semibold text-[#091B36] transition-colors hover:border-[#091B36] hover:bg-slate-50"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-5 py-2.5 text-[13px] font-semibold text-[#091B36] transition-colors hover:border-[#091B36] hover:bg-slate-50 lg:w-auto lg:text-[14px]"
             >
               <Download className="h-4 w-4" /> Download Update
             </Link>
