@@ -101,7 +101,7 @@ export default function HomePage() {
       {/* 2. Welcome to Electrocom + Demo Video (Left text / Right video) */}
       <section
         id="overview-video"
-        className="w-full scroll-mt-24 bg-white bg-[radial-gradient(ellipse_55%_55%_at_82%_50%,rgba(37,99,235,0.065),transparent_70%),radial-gradient(ellipse_40%_45%_at_12%_20%,rgba(245,184,65,0.08),transparent_70%)] px-6 py-20 sm:px-10 lg:px-12 lg:py-24"
+        className="w-full scroll-mt-24 bg-[#FAFCFF] bg-[radial-gradient(ellipse_55%_60%_at_80%_50%,rgba(37,99,235,0.10),transparent_70%),radial-gradient(ellipse_45%_50%_at_12%_20%,rgba(245,184,65,0.13),transparent_70%)] px-6 py-20 sm:px-10 lg:px-12 lg:py-24"
       >
         <ScrollReveal className="mx-auto grid w-full max-w-[1600px] items-center gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-5">
